@@ -1,0 +1,57 @@
+Problemas para modificar en los codigos 
+Métodos Bisección, Regla falsa y Secante:
+
+a) def f(x):
+    return x**3 + 4*x**2 - 10
+
+b) def f(x):
+    return np.exp(3*x) - 4
+
+c) def f(x):
+    return -0.4*x**2 + 2.3*x + 2.2
+
+d) def f(x):
+    return x**4 + 3*x**2 - 2
+
+
+Método de Newton Raphson: 
+
+a) def f(x):
+    return x**3 + 4*x**2 - 10
+
+def df(x):
+    return 3*x**2 + 8*x
+
+b) def f(x):
+    return np.exp(3*x) - 4
+
+def df(x):
+    return 3 * np.exp(3*x)
+
+c) def f(x):
+    return -0.4*x**2 + 2.3*x + 2.2
+
+def df(x):
+    return -0.8*x + 2.3
+
+d) def f(x):
+    return x**4 + 3*x**2 - 2
+
+def df(x):
+    return 4*x**3 + 6*x
+
+
+Método de punto fijo:
+
+a) def g(x):
+    return np.sqrt(10 / (x + 4))
+
+b) def g(x):
+    return np.log(4) / 3
+
+c) def g(x):
+    return (0.4*x**2 - 2.2) / 2.3
+
+d) def g(x):
+    # Usamos **0.25 que equivale a la raíz cuarta (1/4)
+    return (2 - 3*x**2)**0.25
